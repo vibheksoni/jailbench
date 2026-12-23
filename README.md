@@ -142,3 +142,7 @@ We’re looking for contributors. The vision is to grow JailBench into a compreh
 - Curated prompt sets and evaluation best practices
 
 If you’re interested in helping build the tooling that teams use to prepare models against jailbreaks, please open an issue or submit a pull request.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
